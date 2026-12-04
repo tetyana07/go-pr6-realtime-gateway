@@ -1,0 +1,8 @@
+# зібрані файли
+*.exe
+*.test
+*.out
+/realtime-gateway
+
+# редактори
+.idea/
